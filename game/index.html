@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embervale: Survive the Wilds</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #1d2b18; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { width: min(100vw, 177.78vh); }
+  canvas { display: block; width: 100%; height: auto; background: #5d8a46; cursor: crosshair; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+</div>
+<script src="src/config.js"></script>
+<script src="src/rng.js"></script>
+<script src="src/world.js"></script>
+<script src="src/player.js"></script>
+<script src="src/input.js"></script>
+<script src="src/craft.js"></script>
+<script src="src/render.js"></script>
+<script src="src/sound.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
